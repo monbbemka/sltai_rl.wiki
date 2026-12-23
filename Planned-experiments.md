@@ -12,6 +12,7 @@ Possible further experiments for comparison against Vanilla DQN include:
     * Since Vanilla DQNs tend to overestimate predicted Q-values, a Double DQN should exhibit less of this behavior
 * MLP v.s. CNN with 2D-convolution
     * Contrary to MLPs, CNNs preserve spatial relationships and might thus perform better during tasks such as wildfire suppression
+* Comparison to rule-based agent
 * Domain Randomization
     * Use varying domain conditions during training to gauge how agent reacts to unknown conditions during inference
 * Zero-Shot Generalization
