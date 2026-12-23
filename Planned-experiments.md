@@ -10,7 +10,7 @@ Possible further experiments for comparison against Vanilla DQN include:
 
 * Implementation of Double DQN
 * Domain Randomization (train agent on certain domain conditions and then change them during inference -> behaves like transfer learning?)
-* Test various CellObservationWrappers to gauge which features are most influencial during training
+* Feature Ablation (test various CellObservationWrappers to gauge which features are most influencial during training)
 * Reward Function shaping (using CustomRewardWrapper)
 
 ## Evaluation techniques
