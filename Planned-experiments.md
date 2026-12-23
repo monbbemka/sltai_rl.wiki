@@ -9,9 +9,12 @@ The planned scope of this project encompasses the following:
 Possible further experiments for comparison against Vanilla DQN include:
 
 * Implementation of Double DQN
-* Domain Randomization (train agent on certain domain conditions and then change them during inference -> behaves like transfer learning?)
-* Feature Ablation (test various CellObservationWrappers to gauge which features are most influencial during training)
-* Reward Function shaping (using CustomRewardWrapper)
+* Domain Randomization
+    * Train agent on certain domain conditions and then change them during inference -> behaves like transfer learning?
+* Feature Ablation
+    * Test various CellObservationWrappers to gauge which features are most influential during training
+* Reward Function shaping
+    * Using CustomRewardWrapper
 
 ## Evaluation techniques
 
